@@ -54,12 +54,4 @@
             <url>${nexus.url}/repository/maven-snapshots/</url>
         </snapshotRepository>
     </distributionManagement>
-
-    <servers>
-        <server>
-            <id>nexus</id>
-            <username>${env.MAVEN_USERNAME}</username>
-            <password>${env.MAVEN_PASSWORD}</password>
-        </server>
-    </servers>
 </project>
