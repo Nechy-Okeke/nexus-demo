@@ -37,10 +37,10 @@ def main():
     # Configuration - update these values or use environment variables
     NEXUS_URL = os.getenv("NEXUS_URL", "http://localhost:8081")
     USERNAME = os.getenv("NEXUS_USERNAME", "admin")
-    PASSWORD = os.getenv("NEXUS_PASSWORD", "admin123")  # Change this to your actual password
+    PASSWORD = os.getenv("NEXUS_PASSWORD", "cHinecherem_1997")  # Change this to your actual password
 
     # Artifact details
-    REPOSITORY = os.getenv("NEXUS_REPOSITORY", "maven-releases")  # or your hosted repository name
+    REPOSITORY = os.getenv("NEXUS_REPOSITORY", "manual-uploads")  # or your hosted repository name
     GROUP_ID = os.getenv("ARTIFACT_GROUP_ID", "com.example")
     ARTIFACT_ID = os.getenv("ARTIFACT_ID", "my-app")
     VERSION = os.getenv("ARTIFACT_VERSION", "1.0.0")
